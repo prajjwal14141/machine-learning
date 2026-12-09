@@ -1,0 +1,4 @@
+Models used:
+ - Logistic Regression
+ - K-Nearest Neighbours ( k = 35 )
+ - Naive Bayes
